@@ -6,9 +6,9 @@ import { GradientHeading } from "@/components/ui/GradientHeading";
 
 export function About() {
     const stats = [
-        { label: "Years Experience", value: "15+" },
-        { label: "Workers Deployed", value: "50k+" },
-        { label: "Industries Served", value: "20+" },
+        { label: "Years Experience", value: "6+" },
+        { label: "Workers Deployed", value: "100+" },
+        { label: "Industries Served", value: "15+" },
     ];
 
     return (
@@ -27,7 +27,7 @@ export function About() {
                     className="space-y-6"
                 >
                     <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-gray-200 w-fit shadow-sm">
-                        <div className="w-1.5 h-1.5 rounded-full bg-dsp-crimson" />
+                        <div className="w-1.5 h-1.5 rounded-full bg-dsp-primary" />
                         <span className="text-xs uppercase tracking-widest text-dsp-neutral">Who We Are</span>
                     </div>
 
@@ -56,7 +56,7 @@ export function About() {
                 >
                     {stats.map((stat, i) => (
                         <GlassCard key={i} hoverEffect className={i === 2 ? "sm:col-span-2 text-center" : ""}>
-                            <h3 className="text-4xl md:text-5xl font-bold text-dsp-crimson mb-2">{stat.value}</h3>
+                            <h3 className="text-4xl md:text-5xl font-bold text-dsp-primary mb-2">{stat.value}</h3>
                             <p className="text-gray-500 text-sm uppercase tracking-wider">{stat.label}</p>
                         </GlassCard>
                     ))}

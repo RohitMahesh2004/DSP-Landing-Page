@@ -82,12 +82,12 @@ export function PixelHands({ className }: PixelHandsProps) {
                             ctx.beginPath();
                             ctx.arc(x, y, radius, 0, Math.PI * 2);
 
-                            // Red Gradient
-                            const red = 153 + (224 - 153) * normalizedX;
-                            const green = 5 + (4 - 5) * normalizedX;
-                            const blue = 1 + (45 - 1) * normalizedX;
+                            // Green Gradient
+                            const r = 0; // Keeping red 0 for green shades
+                            const g = 130 + (163 - 130) * normalizedX; // 130 -> 163
+                            const b = 86 + (108 - 86) * normalizedX;   // 86 -> 108
 
-                            ctx.fillStyle = `rgba(${red}, ${green}, ${blue}, ${0.8 + wave * 0.2})`;
+                            ctx.fillStyle = `rgba(${r}, ${g}, ${b}, ${0.8 + wave * 0.2})`;
                             ctx.fill();
                         }
                     }

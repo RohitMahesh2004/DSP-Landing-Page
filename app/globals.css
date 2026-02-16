@@ -1,9 +1,10 @@
 @import "tailwindcss";
 
 @theme inline {
-  --color-dsp-crimson: #E0042D;
-  /* Slightly more vibrant */
-  --color-dsp-dark-red: #990501;
+  --color-dsp-primary: #00A36C;
+  --color-dsp-primary-dark: #008256;
+  --color-dsp-orange-bg: #FFFFFF;
+
   --color-dsp-black: #050505;
   --color-dsp-charcoal: #121212;
   --color-dsp-neutral: #1A1A1A;
@@ -37,16 +38,34 @@
 }
 
 .text-glow {
-  text-shadow: 0 0 20px rgba(217, 4, 41, 0.2);
+  text-shadow: 0 0 20px rgba(0, 163, 108, 0.2);
 }
 
 /* Base Styles */
 body {
-  @apply bg-white text-dsp-neutral font-body antialiased selection:bg-dsp-crimson selection:text-white;
+  @apply bg-dsp-orange-bg text-dsp-neutral font-body antialiased selection:bg-dsp-primary selection:text-white;
   background-image:
-    radial-gradient(circle at 50% 0%, rgba(217, 4, 41, 0.05) 0%, transparent 50%),
-    radial-gradient(circle at 80% 80%, rgba(141, 8, 1, 0.03) 0%, transparent 40%);
+    radial-gradient(circle at 50% 0%, rgba(0, 163, 108, 0.05) 0%, transparent 50%),
+    radial-gradient(circle at 80% 80%, rgba(0, 130, 86, 0.03) 0%, transparent 40%);
   background-attachment: fixed;
+}
+
+@keyframes scroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-scroll {
+  animation: scroll 20s linear infinite;
+}
+
+.pause-on-hover:hover .animate-scroll {
+  animation-play-state: paused;
 }
 
 h1,

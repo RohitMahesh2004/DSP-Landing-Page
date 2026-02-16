@@ -71,7 +71,7 @@ export function MouseFollower() {
           White Text + Red Screen = White Text. 
       */}
             <motion.div
-                className="fixed top-0 left-0 bg-[#E0042D] rounded-full pointer-events-none z-[100] mix-blend-screen"
+                className="fixed top-0 left-0 bg-[#00A36C] rounded-full pointer-events-none z-[100] mix-blend-screen"
                 style={{ x, y }}
                 animate={{
                     width: hovering ? 150 : 30,

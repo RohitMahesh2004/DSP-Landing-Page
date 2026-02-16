@@ -7,7 +7,7 @@ import { Footer, CallToAction } from "@/components/sections/Footer";
 
 export default function Home() {
   return (
-    <main className="relative flex min-h-screen flex-col items-center justify-between overflow-x-hidden selection:bg-dsp-crimson">
+    <main className="relative flex min-h-screen flex-col items-center justify-between overflow-x-hidden selection:bg-dsp-primary">
       <Navbar />
       <Hero />
       <About />

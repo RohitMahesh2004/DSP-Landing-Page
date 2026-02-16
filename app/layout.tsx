@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Outfit, Inter } from "next/font/google";
 import "./globals.css";
-import { MouseFollower } from "@/components/ui/MouseFollower";
+
 
 const outfit = Outfit({
   variable: "--font-outfit",
@@ -28,7 +28,7 @@ export default function RootLayout({
       <body
         className={`${outfit.variable} ${inter.variable} antialiased bg-white text-dsp-neutral overflow-x-hidden`}
       >
-        <MouseFollower />
+
         {children}
       </body>
     </html>

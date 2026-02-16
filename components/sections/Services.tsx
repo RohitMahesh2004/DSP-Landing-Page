@@ -44,7 +44,7 @@ export function Services() {
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
                     {services.map((service, idx) => (
                         <GlassCard key={idx} hoverEffect className="group">
-                            <h3 className="text-xl font-bold text-dsp-charcoal mb-3 group-hover:text-dsp-crimson transition-colors border-l-4 border-dsp-crimson pl-4">
+                            <h3 className="text-xl font-bold text-dsp-charcoal mb-3 group-hover:text-dsp-primary transition-colors border-l-4 border-dsp-primary pl-4">
                                 {service.title}
                             </h3>
                             <p className="text-gray-500 text-sm leading-relaxed pl-4">

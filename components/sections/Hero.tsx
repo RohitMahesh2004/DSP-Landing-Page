@@ -15,18 +15,7 @@ export function Hero() {
             <div className="relative z-10 max-w-5xl mx-auto space-y-8">
 
                 {/* Animated Badge */}
-                <motion.div
-                    initial={{ opacity: 0, y: -20 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{ duration: 0.6 }}
-                    className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/60 border border-gray-200 backdrop-blur-md shadow-sm"
-                >
-                    <span className="relative flex h-2 w-2">
-                        <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-dsp-crimson opacity-75"></span>
-                        <span className="relative inline-flex rounded-full h-2 w-2 bg-dsp-crimson"></span>
-                    </span>
-                    <span className="text-sm font-medium text-dsp-neutral tracking-wide uppercase">Premier Workforce Solutions</span>
-                </motion.div>
+
 
                 {/* Hero Text */}
                 <motion.div
@@ -34,8 +23,8 @@ export function Hero() {
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.8, delay: 0.2 }}
                 >
-                    <GradientHeading size="xl" className="leading-tight">
-                        DSP — Powering <br /> Workforce Excellence
+                    <GradientHeading size="lg" className="leading-tight">
+                        Elevating Service Standards
                     </GradientHeading>
                 </motion.div>
 
@@ -45,8 +34,8 @@ export function Hero() {
                     transition={{ duration: 1, delay: 0.4 }}
                     className="text-lg md:text-xl text-gray-500 max-w-2xl mx-auto leading-relaxed"
                 >
-                    Your trusted partner for specialized manpower and strategic staffing.
-                    We define the future of industrial performance through premium talent solutions.
+                    Integrated facility solutions for apartments, gated communities, and commercial properties.
+                    Powered by trained manpower, efficient systems, and a commitment to quality service.
                 </motion.p>
 
                 {/* CTAs */}

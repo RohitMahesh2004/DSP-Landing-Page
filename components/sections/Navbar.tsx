@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import { GlossyButton } from "@/components/ui/GlossyButton";
+import { BrandLogo } from "@/components/ui/BrandLogo";
 import Link from "next/link";
 import { useState, useEffect } from "react";
 import { cn } from "@/lib/utils";
@@ -26,33 +27,39 @@ export function Navbar() {
             )}
         >
             <div className={cn(
-                "pointer-events-auto flex items-center justify-between px-6 py-3 rounded-full border transition-all duration-300",
+                "pointer-events-auto flex items-center justify-between px-8 py-4 rounded-full border transition-all duration-300",
                 scrolled
-                    ? "bg-white/90 backdrop-blur-xl border-gray-200 shadow-xl shadow-gray-200/50 w-[90%] md:w-[70%]"
+                    ? "bg-white/90 backdrop-blur-xl border-gray-200 shadow-xl shadow-gray-200/50 w-[95%] md:w-[80%]"
                     : "bg-transparent border-transparent w-[95%]"
             )}>
                 {/* Logo */}
-                <Link href="/" className="text-2xl font-bold tracking-tighter text-dsp-charcoal">
-                    DSP<span className="text-dsp-crimson">.</span>
+                {/* Logo */}
+                {/* Logo */}
+                <Link href="/" className="flex flex-col items-center leading-none gap-0 font-bold tracking-tighter text-dsp-charcoal transition-all duration-300">
+                    <BrandLogo className={cn("transition-all duration-300", scrolled ? "w-12 h-12" : "w-16 h-16")} />
+                    <span className={cn(
+                        "text-lg transition-all duration-300 overflow-hidden",
+                        scrolled ? "max-h-0 opacity-0" : "max-h-8 opacity-100"
+                    )}>DSP</span>
                 </Link>
 
                 {/* Desktop Links */}
-                <div className="hidden md:flex items-center gap-8">
+                <div className="hidden md:flex items-center gap-12">
                     {["About", "Services", "Why Us"].map((item) => (
                         <Link
                             key={item}
                             href={`#${item.toLowerCase().replace(" ", "-")}`}
-                            className="text-sm font-medium text-gray-600 hover:text-dsp-charcoal transition-colors relative group"
+                            className="text-base font-bold uppercase text-gray-600 hover:text-dsp-charcoal transition-colors relative group"
                         >
                             {item}
-                            <span className="absolute -bottom-1 left-0 w-0 h-px bg-dsp-crimson transition-all group-hover:w-full" />
+                            <span className="absolute -bottom-1 left-0 w-0 h-px bg-dsp-primary transition-all group-hover:w-full" />
                         </Link>
                     ))}
                 </div>
 
                 {/* CTA */}
                 <div className="flex items-center gap-4">
-                    <GlossyButton variant="primary" className="px-6 py-2 text-sm hidden sm:flex">
+                    <GlossyButton variant="primary" className="px-6 py-2.5 text-base hidden sm:flex">
                         Contact Us
                     </GlossyButton>
                 </div>
